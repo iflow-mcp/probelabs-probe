@@ -1,5 +1,5 @@
 {
-  "name": "@probelabs/probe",
+  "name": "@iflow-mcp/probelabs-probe",
   "version": "0.6.0-rc88",
   "description": "Node.js wrapper for the probe code search tool",
   "main": "src/index.js",
@@ -29,7 +29,7 @@
     }
   },
   "bin": {
-    "probe": "bin/probe"
+    "iflow-mcp_probelabs-probe": "bin/probe"
   },
   "files": [
     "src/**/*",
